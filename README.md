@@ -4,6 +4,10 @@
 
 **[Download FS25_MultiViewCameraMonitor.zip](https://github.com/WHG-gh/MultiView-Kameramonitor/releases/latest/download/FS25_MultiViewCameraMonitor.zip)**
 
+[![Video ansehen / Watch the video](bilder/video.jpg)](https://youtu.be/HDXz2sL_sC4)
+
+[Video ansehen / Watch the video](https://youtu.be/HDXz2sL_sC4) (1:26)
+
 [Deutsch](#deutsch) · [English](#english)
 
 ## Deutsch
