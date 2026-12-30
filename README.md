@@ -1,6 +1,6 @@
 # MultiView Camera Monitor
 
-**Mod for Farming Simulator 25** · Mod für den Landwirtschafts-Simulator 25 · Version 1.0.0.0 · nur PC / PC only
+**Mod for Farming Simulator 25** · Mod für den Landwirtschafts-Simulator 25 · Version 1.0.0.2 · nur PC / PC only
 
 **[Download FS25_MultiViewCameraMonitor.zip](https://github.com/WHG-gh/MultiView-Kameramonitor/releases/latest/download/FS25_MultiViewCameraMonitor.zip)**
 
@@ -44,7 +44,7 @@ Im Stand lässt sich der Kabinenmonitor außerdem drehen und neigen, auch seine 
 
 ### Kamera- und Monitor-Set
 
-Beim Kauf eines Fahrzeugs mit Fahrersitz wählst du das Set im Shop für 9.500 € dazu. Vorhandene Fahrzeuge rüstest du in der Werkstatt nach. Ohne das Set gibt es im Fahrzeug weder Monitor noch Fenster.
+Beim Kauf eines Fahrzeugs mit Fahrersitz wählst du das Set im Shop für 9.500 € dazu. Vorhandene Fahrzeuge rüstest du in der Werkstatt nach. **Zum Ausprobieren:** In gemieteten Fahrzeugen und in Leihfahrzeugen für Aufträge ist das Set immer eingebaut, ohne Aufpreis. Ohne das Set gibt es im Fahrzeug weder Monitor noch Fenster.
 
 ### Einstellungen
 
@@ -121,7 +121,7 @@ While standing still, the cab monitor can also be turned and tilted, and its mou
 
 ### Camera and monitor set
 
-When you buy a vehicle with a driver's seat, you can add the set in the shop for 9,500 €. Existing vehicles can be retrofitted in the workshop. Without the set, a vehicle has neither monitor nor window.
+When you buy a vehicle with a driver's seat, you can add the set in the shop for 9,500 €. Existing vehicles can be retrofitted in the workshop. **Try it out:** Leased vehicles and vehicles borrowed for contracts always have the set installed at no extra cost. Without the set, a vehicle has neither monitor nor window.
 
 ### Settings
 
